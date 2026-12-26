@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1798313823|5930721';
+const CACHE_VERSION = '1798315229|9071517';
 /** @type {string} */
 const CACHE_PREFIX = 'The Gray Rooster-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
